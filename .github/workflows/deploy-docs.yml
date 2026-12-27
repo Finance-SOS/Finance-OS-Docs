@@ -27,6 +27,8 @@ jobs:
         if: github.event_name != 'pull_request'
         id: pages
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
 
       - name: Setup Node.js 24
         uses: actions/setup-node@v4
